@@ -1,0 +1,4 @@
+# Optional Computer Vision extras (requires Python 3.10–3.12 on most platforms)
+-r requirements.txt
+opencv-python-headless==4.10.0.84
+mediapipe==0.10.18
